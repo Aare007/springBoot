@@ -1,7 +1,6 @@
 package com.amarnath.module2.dto;
 
-import lombok.*;
-import lombok.experimental.FieldDefaults;
+
 import org.springframework.boot.web.servlet.FilterRegistration;
 
 import java.time.LocalDate;
@@ -12,6 +11,9 @@ public class EmployeeDTO {
     private Long id;
     private String name;
     private String email;
+    private Integer age;
+    private LocalDate dateOfJoining;
+    private Boolean isActive;
 
     public EmployeeDTO(){
 
@@ -74,8 +76,5 @@ public class EmployeeDTO {
         isActive = active;
     }
 
-    private Integer age;
-    private LocalDate dateOfJoining;
-    private Boolean isActive;
 
 }
